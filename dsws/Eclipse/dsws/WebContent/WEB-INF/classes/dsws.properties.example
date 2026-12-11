@@ -1,0 +1,6 @@
+# Template de configuração do banco PostgreSQL do backend dsws
+# Copie este arquivo para dsws.properties (fora do controle de versão) e preencha as credenciais reais.
+db.servidor=localhost
+db.base=dsws
+db.usuario=dsws
+db.senha=CHANGE_ME
