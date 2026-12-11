@@ -1,0 +1,16 @@
+*.class
+
+# Package Files #
+*.jar
+*.war
+!tomcat/deploy/*.war
+*.ear
+
+# Maven build outputs
+target/
+
+# Eclipse workspace metadata
+.metadata/
+
+# Local credentials
+**/dsws.properties
