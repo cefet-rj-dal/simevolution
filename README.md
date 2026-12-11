@@ -112,12 +112,17 @@ simevolution/
 
 ---
 
-## Desenvolvedores e Instituição
+## Desenvolvedores, Pesquisa e Instituição
 
-Projeto mantido pelo **Data Analytics Lab (DAL)** — **UFCIRJ** *(anteriormente GPCA — CEFET/RJ)*:
+Projeto desenvolvido na **Escola de Informática e Computação (EIC)** / **Data Analytics Lab (DAL) — UFCIRJ** *(anteriormente GPCA / CEFET-RJ)*.
 
-- **Coordenação:** Prof. Dr. **Eduardo Ogasawara** ([GitHub](https://github.com/eogasawara))
-- **Desenvolvimento original:** Josué Cardoso e equipe do **Data Analytics Lab (DAL)** ([GitHub Organization](https://github.com/cefet-rj-dal))
+### Trabalho de Conclusão de Curso (TCC) e Desenvolvimento
+- **Título:** *Sim-Evolution: Uma Perspectiva de Apoio ao Aprendizado de Biologia no Ensino Médio através de Simulador Educativo* (2017) — [Página oficial no Portal EIC](https://eic.cefet-rj.br/portal/sim-evolution/).
+- **Autores / Desenvolvedores:** **Diego Vaz Caetano**, **Josué Dias Cardoso** e **Luana Guimarães Piani Ferreira**.
+- **Orientadores:** Prof. **Leonardo Lignani** e Prof. Dr. **Eduardo Ogasawara** ([GitHub](https://github.com/eogasawara)).
+
+### Laboratório
+- **Data Analytics Lab (DAL):** [GitHub Organization (`cefet-rj-dal`)](https://github.com/cefet-rj-dal).
 
 ---
 
